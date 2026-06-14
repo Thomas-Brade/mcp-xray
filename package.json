@@ -1,0 +1,36 @@
+{
+  "name": "mcp-xray",
+  "version": "0.1.0",
+  "description": "See what your MCP server actually does. A debugging proxy that reveals every request, response, error, silent tool failure, slow call, and retry storm between your AI client and your MCP server.",
+  "type": "module",
+  "bin": {
+    "mcp-xray": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "demo": "npm run build && node dist/demo.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "debug",
+    "proxy",
+    "observability",
+    "claude",
+    "cursor",
+    "ai-agents"
+  ],
+  "author": "Thomas-Brade",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
